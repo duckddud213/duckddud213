@@ -1,3 +1,10 @@
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Cowboy%20Hat%20Face.png" alt="Cowboy Hat Face" width="25" height="25" /> Status
+![](./profile-3d-contrib/profile-night-rainbow.svg)
+![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=duckddud213)![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=ragabys)
+![mazandi profile](http://mazandi.herokuapp.com/api?handle=duckddud213&theme=dark)![mazandi profile](http://mazandi.herokuapp.com/api?handle=ragabys&theme=dark)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs?username=duckddud213&layout=compact&theme=onedark)
+![duckddud213's GitHub stats](https://github-stats-extended.vercel.app/api?username=duckddud213&show_icons=true&theme=radical)
+![Hits](https://hits.sh/github.com/duckddud213.svg?view=today-total&color=79C83D&labelColor=555555)
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png" alt="Astonished Face" width="25" height="25" /> Skills & Tools
 <p>
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Hundred%20Points.png" alt="Hundred Points" width="25" height="25" />
@@ -31,11 +38,3 @@
   <img src="https://img.shields.io/badge/Prezi-%23000000.svg?style=for-the-badge&amp;logo=Prezi&amp;logoColor=white" alt="Prezi" />
   <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&amp;logo=Canva&amp;logoColor=white" alt="Canva" />
 </p>
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Cowboy%20Hat%20Face.png" alt="Cowboy Hat Face" width="25" height="25" /> Status
-![](./profile-3d-contrib/profile-night-rainbow.svg)
-![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=duckddud213)![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=ragabys)
-![mazandi profile](http://mazandi.herokuapp.com/api?handle=duckddud213&theme=dark)![mazandi profile](http://mazandi.herokuapp.com/api?handle=ragabys&theme=dark)
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs?username=duckddud213&layout=compact&theme=onedark)
-![duckddud213's GitHub stats](https://github-stats-extended.vercel.app/api?username=duckddud213&show_icons=true&theme=radical)
-![Hits](https://hits.sh/github.com/duckddud213.svg?view=today-total&color=79C83D&labelColor=555555)
-
