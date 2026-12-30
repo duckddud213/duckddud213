@@ -1,11 +1,16 @@
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Cowboy%20Hat%20Face.png" alt="Cowboy Hat Face" width="25" height="25" /> Status
-![](./profile-3d-contrib/profile-night-rainbow.svg)
-![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=duckddud213)![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=ragabys)
-![mazandi profile](http://mazandi.herokuapp.com/api?handle=duckddud213&theme=dark)![mazandi profile](http://mazandi.herokuapp.com/api?handle=ragabys&theme=dark)
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs?username=duckddud213&layout=compact&theme=onedark)
-![duckddud213's GitHub stats](https://github-stats-extended.vercel.app/api?username=duckddud213&show_icons=true&theme=radical)
-![Hits](https://hits.sh/github.com/duckddud213.svg?view=today-total&color=79C83D&labelColor=555555)
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png" alt="Astonished Face" width="25" height="25" /> Skills & Tools
+<p><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Cowboy%20Hat%20Face.png" alt="Cowboy Hat Face" width="25" height="25" /> Status</p>
+<p>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=duckddud213&amp;layout=compact&amp;theme=onedark" alt="Most Used Languages" width="43%" /><img src="https://github-stats-extended.vercel.app/api?username=duckddud213&amp;show_icons=true&amp;theme=radical" alt="GitHub Stats" width="57%" />
+</p>
+<p>
+  <img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=duckddud213" alt="duckddud213 백준 티어" width="50%" /><img src="http://mazandi.herokuapp.com/api?handle=duckddud213&amp;theme=dark" alt="duckddud213 백준 스트릭" width="50%" />
+</p>
+<details>
+  <summary>Contribution 3D</summary>
+<p><img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" /></p>
+</details>
+<p><img src="https://hits.sh/github.com/duckddud213.svg?view=today-total&amp;color=79C83D&amp;labelColor=555555" alt="Hits" /></p>
+<p><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png" alt="Astonished Face" width="25" height="25" /> Skills & Tools</p>
 <p>
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Hundred%20Points.png" alt="Hundred Points" width="25" height="25" />
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Android" />
